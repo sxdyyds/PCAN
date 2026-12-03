@@ -86,7 +86,18 @@ https://drive.google.com/drive/folders/1weZgNT9Hn-Drvvs_Hcck8c0fhP5bdo4t?usp=sha
 If you find this repository helpful, you may cite:
 
 ```tex
-
+@article{CONG2026109991,
+title = {PCAN: A Partial Cross-Aggregation Network for Lightweight Image Super-Resolution},
+journal = {Neural Networks},
+pages = {109991},
+year = {2026},
+issn = {0893-6080},
+doi = {https://doi.org/10.1016/j.neunet.2026.109991},
+url = {https://www.sciencedirect.com/science/article/pii/S0893608026014437},
+author = {Yizhi Cong and Ying Zhao and Haoran Zhu and Hairui Ren},
+keywords = {Lightweight image super-resolution, High-frequency feature enhancement, CNN and ViT hybrid model},
+abstract = {Although vision transformers (ViTs) have been widely adopted for lightweight image super-resolution due to their ability to capture long-range dependencies, two common issues still persist: 1) ViT-based methods typically focus on sophisticated designs for self-attention but lack local feature extraction capabilities akin to convolutions, often neglecting high-frequency details crucial for enhancing image sharpness and quality; 2) The lightweight design of ViT blocks has not been fully explored, leaving computational resources constrained by complex architectures. To address these issues, we propose a novel cross-symmetric aggregation (CSA) module, which is placed before ViT blocks as a pre-enhancement component. CSA utilizes symmetric depthwise convolutions (DWConv) to capture local features, while cross-attention fusion enhances high-frequency information, improving the decoding capabilities of the ViT block from the input side. Additionally, we design lightweight ViT blocks, including a partial multi-head cross attention (PMCA) module and a partial orthogonal feedforward network (POFN), which reduce computational overhead by removing redundant features through partial channel selection. We formulate the proposed CSA, PMCA, and POFN into a network named Partial Cross-Aggregation Network (PCAN). Extensive experiments demonstrate the effectiveness of our PCAN. Compared with state-of-the-art methods, our PCAN achieves optimal performance and visual quality with the lowest complexity. The code is available at https://github.com/sxdyyds/PCAN.}
+}
 ```
 
 **Acknowledgment:** This code is based on the [BasicSR](https://github.com/xinntao/BasicSR) toolbox.
